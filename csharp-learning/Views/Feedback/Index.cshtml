@@ -1,0 +1,21 @@
+@model IEnumerable<BookStore.Models.Feedback>
+
+
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+
+<h2>评论</h2>
+@foreach (var feedback in Model)
+{
+    <div>
+        <div>@feedback.Name</div>
+        <div>@feedback.Email</div>
+        <div>@feedback.Message</div>
+        <div>@feedback.CreateDateUTC</div>
+    </div>
+}

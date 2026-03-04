@@ -1,0 +1,30 @@
+@* @model IEnumerable<BookStore.Models.Noodle> *@
+@model BookStore.ViewModels.HomeViewModel
+
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+@foreach (var noodle in Model.Noodles)
+{
+    <div>
+        <div>@noodle.Name</div>
+        <div>$ @noodle.Price</div>
+        <div>@noodle.LongDesc</div>
+    </div>
+}
+
+
+<h2>评论</h2>
+@foreach (var feedback in Model.Feedbacks)
+{
+    <div>
+        <div>@feedback.Name</div>
+        <div>@feedback.Email</div>
+        <div>@feedback.Message</div>
+        <div>@feedback.CreateDateUTC</div>
+    </div>
+}

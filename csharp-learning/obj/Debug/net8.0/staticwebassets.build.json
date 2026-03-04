@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "P6e9IFi3KzXZbCw+wcuCwCs/DsAgqJmRvIhvEXIFnGA=",
+  "Source": "csharp-learning",
+  "BasePath": "_content/csharp-learning",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "csharp-learning/wwwroot",
+      "Source": "csharp-learning",
+      "ContentRoot": "/Users/jeffery/Documents/workspace/csharp/backup/csharp-learning/csharp-learning/wwwroot/",
+      "BasePath": "_content/csharp-learning",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}
