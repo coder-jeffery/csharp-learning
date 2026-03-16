@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ue0MAEMVm80=",
+  "dgSpecHash": "jkDv9CY5GvE=",
   "success": true,
-  "projectFilePath": "/Users/jeffery/Documents/workspace/csharp/backup/csharp-learning/csharp-learning/csharp-learning.csproj",
+  "projectFilePath": "/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/csharp-learning.csproj",
   "expectedPackageFiles": [
     "/Users/jeffery/.nuget/packages/microsoft.aspnetcore.openapi/8.0.22/microsoft.aspnetcore.openapi.8.0.22.nupkg.sha512",
     "/Users/jeffery/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",

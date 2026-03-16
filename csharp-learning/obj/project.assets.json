@@ -487,11 +487,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/jeffery/Documents/workspace/csharp/backup/csharp-learning/csharp-learning/csharp-learning.csproj",
+      "projectUniqueName": "/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/csharp-learning.csproj",
       "projectName": "csharp-learning",
-      "projectPath": "/Users/jeffery/Documents/workspace/csharp/backup/csharp-learning/csharp-learning/csharp-learning.csproj",
+      "projectPath": "/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/csharp-learning.csproj",
       "packagesPath": "/Users/jeffery/.nuget/packages/",
-      "outputPath": "/Users/jeffery/Documents/workspace/csharp/backup/csharp-learning/csharp-learning/obj/",
+      "outputPath": "/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/jeffery/.nuget/NuGet/NuGet.Config"

@@ -1,0 +1,15 @@
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/bin/Debug/net8.0/Algorithm
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/bin/Debug/net8.0/Algorithm.deps.json
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/bin/Debug/net8.0/Algorithm.runtimeconfig.json
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/bin/Debug/net8.0/Algorithm.dll
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/bin/Debug/net8.0/Algorithm.pdb
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/Algorithm.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/Algorithm.AssemblyInfoInputs.cache
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/Algorithm.AssemblyInfo.cs
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/Algorithm.csproj.CoreCompileInputs.cache
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/Algorithm.sourcelink.json
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/Algorithm.dll
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/refint/Algorithm.dll
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/Algorithm.pdb
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/Algorithm.genruntimeconfig.cache
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/Knowledge/Algorithm/Algorithm/Algorithm/obj/Debug/net8.0/ref/Algorithm.dll

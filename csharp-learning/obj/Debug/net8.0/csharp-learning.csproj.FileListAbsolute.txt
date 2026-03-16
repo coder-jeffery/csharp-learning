@@ -34,3 +34,13 @@
 /Users/jeffery/Documents/workspace/csharp/backup/csharp-learning/csharp-learning/bin/Debug/net8.0/csharp-learning.staticwebassets.runtime.json
 /Users/jeffery/Documents/workspace/csharp/backup/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.RazorAssemblyInfo.cache
 /Users/jeffery/Documents/workspace/csharp/backup/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.RazorAssemblyInfo.cs
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.csproj.AssemblyReference.cache
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.AssemblyInfoInputs.cache
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.AssemblyInfo.cs
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.csproj.CoreCompileInputs.cache
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.MvcApplicationPartsAssemblyInfo.cs
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.MvcApplicationPartsAssemblyInfo.cache
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.RazorAssemblyInfo.cache
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.RazorAssemblyInfo.cs
+/Users/jeffery/Documents/workspace/csharp/csharp-learning/csharp-learning/obj/Debug/net8.0/csharp-learning.sourcelink.json
